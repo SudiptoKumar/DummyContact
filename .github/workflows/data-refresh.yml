@@ -1,0 +1,35 @@
+name: Monthly postal data refresh
+on:
+  schedule:
+    - cron: '0 3 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run data:refresh
+      - run: npm run data:locales
+      - run: npm run data:ae
+      - run: python3 scripts/validate-data.py
+      - run: npm run verify
+      - uses: actions/upload-artifact@v4
+        with:
+          name: postal-refresh-candidate
+          path: |
+            public/data
+            public/locales
+            public/catalog/AE-places.json
+            evidence/sources
+            evidence/data-stats.json
+          retention-days: 7

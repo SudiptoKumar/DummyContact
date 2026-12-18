@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>DummyContact logo</title>
+  <path fill="#b9d6f2" fill-rule="evenodd" d="M106 44h80a30 30 0 0 1 30 30v80a30 30 0 0 1-30 30h-80a30 30 0 0 1-30-30V74a30 30 0 0 1 30-30Zm0 16a14 14 0 0 0-14 14v80a14 14 0 0 0 14 14h80a14 14 0 0 0 14-14V74a14 14 0 0 0-14-14Z"/>
+  <rect x="40" y="76" width="140" height="140" rx="30" fill="#0066cc"/>
+  <circle cx="110" cy="128" r="20" fill="#fff"/>
+  <rect x="72" y="164" width="76" height="14" rx="7" fill="#fff"/>
+  <rect x="86" y="190" width="48" height="12" rx="6" fill="#cce2f7"/>
+</svg>

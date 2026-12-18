@@ -1,0 +1,74 @@
+{
+  "original_json_files": 33664,
+  "original_json_bytes": 346498078,
+  "files": 3239,
+  "bytes": 51588048,
+  "packs": 3238,
+  "reverse_packs": 460,
+  "country_packs": 2778,
+  "largest": [
+    [
+      "manifest.json",
+      502676
+    ],
+    [
+      "countries/GB/BT.pack",
+      395937
+    ],
+    [
+      "countries/GB/NE.pack",
+      271367
+    ],
+    [
+      "countries/GB/NG.pack",
+      238140
+    ],
+    [
+      "countries/GB/PE.pack",
+      233426
+    ],
+    [
+      "countries/GB/BS.pack",
+      214392
+    ],
+    [
+      "countries/GB/NR.pack",
+      202554
+    ],
+    [
+      "countries/GB/SA.pack",
+      201013
+    ],
+    [
+      "countries/GB/EH.pack",
+      196645
+    ],
+    [
+      "countries/GB/RG.pack",
+      193116
+    ],
+    [
+      "countries/GB/TN.pack",
+      191288
+    ],
+    [
+      "countries/GB/EX.pack",
+      191195
+    ],
+    [
+      "countries/GB/PO.pack",
+      189493
+    ],
+    [
+      "countries/GB/LE.pack",
+      188786
+    ],
+    [
+      "countries/GB/IP.pack",
+      184695
+    ]
+  ],
+  "lossless_prefix_sha256_comparison": "PASS",
+  "countries": 124,
+  "records": 4833159
+}

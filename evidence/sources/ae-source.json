@@ -1,0 +1,7 @@
+{
+  "url": "https://download.geonames.org/export/dump/AE.zip",
+  "sha256": "4bf638b023c5cba84d504e0ad00f0a41f8785cba799c4ef6e753284e83c75d04",
+  "places": 7,
+  "emirateSource": "https://u.ae/en/about-the-uae/the-seven-emirates",
+  "postal": "No postal codes generated; GeoNames grid IDs excluded"
+}

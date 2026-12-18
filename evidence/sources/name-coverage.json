@@ -1,0 +1,1017 @@
+{
+  "release": "v2026.10",
+  "license": "CC BY 4.0",
+  "attribution": "Names data from Onomaverse (https://onomaverse.com/datasets), licensed CC BY 4.0. Subset selected, sorted and trimmed.",
+  "sources": {
+    "given-name-frequency.csv": {
+      "url": "https://github.com/onomaverse/datasets/releases/download/v2026.10/given-name-frequency.csv",
+      "sha256": "0cfcc75add9651bd33cb1894feb2e06277bd138f5b06cde79f1a251b180eb5bf"
+    },
+    "surname-frequency.csv": {
+      "url": "https://github.com/onomaverse/datasets/releases/download/v2026.10/surname-frequency.csv",
+      "sha256": "c5e08dfe79406299737605b335a67943809b4bea5e40ed631128b525670ab66f"
+    }
+  },
+  "countries": {
+    "AD": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 72,
+      "female": 75,
+      "surname": 120,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "AE": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "AI": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 107,
+      "female": 108,
+      "surname": 112,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "AL": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 43,
+      "female": 11,
+      "surname": 36,
+      "reason": null
+    },
+    "AM": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 37,
+      "female": 43,
+      "surname": 42,
+      "reason": null
+    },
+    "AR": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "AS": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 110,
+      "female": 103,
+      "surname": 106,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "AT": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "AU": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 66,
+      "female": 66,
+      "surname": 99,
+      "reason": null
+    },
+    "AX": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 67,
+      "female": 66,
+      "surname": 88,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "AZ": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 8,
+      "female": 5,
+      "surname": 9,
+      "reason": null
+    },
+    "BD": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 62,
+      "surname": 80,
+      "reason": null
+    },
+    "BE": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "BG": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 37,
+      "female": 21,
+      "surname": 58,
+      "reason": null
+    },
+    "BM": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 110,
+      "female": 104,
+      "surname": 105,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "BR": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "BY": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 100,
+      "female": 61,
+      "surname": 113,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "CA": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "CC": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 108,
+      "female": 99,
+      "surname": 112,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "CH": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "CL": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "CN": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 53,
+      "female": 53,
+      "surname": 80,
+      "reason": null
+    },
+    "CO": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "CR": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "CX": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 105,
+      "female": 110,
+      "surname": 109,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "CY": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 18,
+      "female": 21,
+      "surname": 40,
+      "reason": null
+    },
+    "CZ": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "DE": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "DK": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "DO": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 73,
+      "female": 79,
+      "surname": 120,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "DZ": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "EC": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 27,
+      "female": 20,
+      "surname": 32,
+      "reason": null
+    },
+    "EE": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 4,
+      "female": 10,
+      "surname": 17,
+      "reason": null
+    },
+    "ES": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "FI": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "FK": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 112,
+      "female": 110,
+      "surname": 110,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "FM": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 110,
+      "female": 108,
+      "surname": 106,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "FO": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 74,
+      "female": 73,
+      "surname": 81,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "FR": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "GB": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "GF": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 105,
+      "female": 113,
+      "surname": 82,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "GG": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 108,
+      "female": 103,
+      "surname": 110,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "GI": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 110,
+      "female": 101,
+      "surname": 109,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "GL": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 75,
+      "female": 77,
+      "surname": 77,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "GP": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 105,
+      "female": 105,
+      "surname": 81,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "GS": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 103,
+      "female": 103,
+      "surname": 112,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "GT": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "GU": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 111,
+      "female": 109,
+      "surname": 108,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "HK": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "HM": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 107,
+      "female": 101,
+      "surname": 106,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "HN": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 73,
+      "female": 78,
+      "surname": 120,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "HR": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 74,
+      "female": 80,
+      "surname": 33,
+      "reason": null
+    },
+    "HT": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 110,
+      "female": 103,
+      "surname": 77,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "HU": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 46,
+      "female": 49,
+      "surname": 44,
+      "reason": null
+    },
+    "ID": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 11,
+      "female": 19,
+      "surname": 27,
+      "reason": null
+    },
+    "IE": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "IM": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 107,
+      "female": 110,
+      "surname": 108,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "IN": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "IO": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 107,
+      "female": 106,
+      "surname": 104,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "IS": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 4,
+      "female": 6,
+      "surname": 4,
+      "reason": null
+    },
+    "IT": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "JE": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 104,
+      "female": 110,
+      "surname": 110,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "JP": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 35,
+      "female": 26,
+      "surname": 79,
+      "reason": null
+    },
+    "KE": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 106,
+      "female": 108,
+      "surname": 106,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "KR": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 98,
+      "female": 101,
+      "surname": 73,
+      "reason": null
+    },
+    "LI": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 90,
+      "female": 79,
+      "surname": 96,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "LK": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 109,
+      "female": 98,
+      "surname": 75,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "LT": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 14,
+      "female": 21,
+      "surname": 15,
+      "reason": null
+    },
+    "LU": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 27,
+      "female": 40,
+      "surname": 68,
+      "reason": null
+    },
+    "LV": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 70,
+      "female": 65,
+      "surname": 110,
+      "reason": null
+    },
+    "MA": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "MC": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 107,
+      "female": 109,
+      "surname": 81,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "MD": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 87,
+      "female": 95,
+      "surname": 100,
+      "reason": null
+    },
+    "MH": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 102,
+      "female": 105,
+      "surname": 111,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "MK": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 96,
+      "female": 96,
+      "surname": 110,
+      "reason": null
+    },
+    "MN": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 107,
+      "female": 105,
+      "surname": 109,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "MO": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 15,
+      "female": 23,
+      "surname": 56,
+      "reason": null
+    },
+    "MP": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 108,
+      "female": 107,
+      "surname": 107,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "MQ": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 106,
+      "female": 102,
+      "surname": 80,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "MT": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 23,
+      "female": 21,
+      "surname": 39,
+      "reason": null
+    },
+    "MW": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 108,
+      "female": 105,
+      "surname": 111,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "MX": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "MY": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "NC": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 111,
+      "female": 107,
+      "surname": 87,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "NF": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 72,
+      "female": 65,
+      "surname": 99,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "NL": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "NO": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 69,
+      "female": 53,
+      "surname": 80,
+      "reason": null
+    },
+    "NR": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 109,
+      "female": 109,
+      "surname": 106,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "NU": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 103,
+      "female": 100,
+      "surname": 102,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "NZ": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 77,
+      "female": 68,
+      "surname": 101,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "PA": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "PE": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "PF": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 107,
+      "female": 104,
+      "surname": 88,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "PH": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 38,
+      "female": 38,
+      "surname": 80,
+      "reason": null
+    },
+    "PK": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 18,
+      "female": 18,
+      "surname": 20,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "PL": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "PM": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 103,
+      "female": 105,
+      "surname": 83,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "PN": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 108,
+      "female": 103,
+      "surname": 108,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "PR": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 9,
+      "female": 17,
+      "surname": 32,
+      "reason": null
+    },
+    "PT": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "PW": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 108,
+      "female": 109,
+      "surname": 110,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "PY": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 69,
+      "female": 75,
+      "surname": 120,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "RE": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 107,
+      "female": 108,
+      "surname": 86,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "RO": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 102,
+      "female": 107,
+      "surname": 96,
+      "reason": null
+    },
+    "RS": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 20,
+      "female": 10,
+      "surname": 10,
+      "reason": null
+    },
+    "RU": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "SE": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "SG": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "SI": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 14,
+      "female": 13,
+      "surname": 20,
+      "reason": null
+    },
+    "SJ": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 44,
+      "female": 46,
+      "surname": 84,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "SK": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 91,
+      "female": 95,
+      "surname": 111,
+      "reason": null
+    },
+    "SM": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 117,
+      "female": 111,
+      "surname": 114,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "TC": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 107,
+      "female": 105,
+      "surname": 107,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "TH": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 109,
+      "female": 112,
+      "surname": 78,
+      "reason": null
+    },
+    "TR": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "UA": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 84,
+      "female": 90,
+      "surname": 95,
+      "reason": null
+    },
+    "US": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "UY": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    },
+    "VA": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 116,
+      "female": 105,
+      "surname": 117,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "VI": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 110,
+      "female": 107,
+      "surname": 111,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "VN": {
+      "coverage": "Country locale",
+      "source": "Faker 9.9 country locale",
+      "male": 112,
+      "female": 113,
+      "surname": 26,
+      "reason": null
+    },
+    "WF": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 112,
+      "female": 111,
+      "surname": 85,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "WS": {
+      "coverage": "Generic locale",
+      "source": "Faker generic locale",
+      "male": 108,
+      "female": 111,
+      "surname": 107,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "YT": {
+      "coverage": "Related-language locale",
+      "source": "Faker related-language locale",
+      "male": 105,
+      "female": 112,
+      "surname": 84,
+      "reason": "No full country dataset with at least four given names per gender and four surnames in Onomaverse; no dedicated Faker locale configured."
+    },
+    "ZA": {
+      "coverage": "Attested country names",
+      "source": "Onomaverse v2026.10",
+      "male": 80,
+      "female": 80,
+      "surname": 80,
+      "reason": null
+    }
+  }
+}

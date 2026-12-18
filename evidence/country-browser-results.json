@@ -1,0 +1,502 @@
+[
+  {
+    "code": "AU",
+    "pass": true
+  },
+  {
+    "code": "CA",
+    "pass": true
+  },
+  {
+    "code": "DK",
+    "pass": true
+  },
+  {
+    "code": "FR",
+    "pass": true
+  },
+  {
+    "code": "DE",
+    "pass": true
+  },
+  {
+    "code": "IE",
+    "pass": true
+  },
+  {
+    "code": "JP",
+    "pass": true
+  },
+  {
+    "code": "NL",
+    "pass": true
+  },
+  {
+    "code": "NZ",
+    "pass": true
+  },
+  {
+    "code": "NO",
+    "pass": true
+  },
+  {
+    "code": "SG",
+    "pass": true
+  },
+  {
+    "code": "SE",
+    "pass": true
+  },
+  {
+    "code": "CH",
+    "pass": true
+  },
+  {
+    "code": "GB",
+    "pass": true
+  },
+  {
+    "code": "US",
+    "pass": true
+  },
+  {
+    "code": "AT",
+    "pass": true
+  },
+  {
+    "code": "BE",
+    "pass": true
+  },
+  {
+    "code": "BR",
+    "pass": true
+  },
+  {
+    "code": "CZ",
+    "pass": true
+  },
+  {
+    "code": "FI",
+    "pass": true
+  },
+  {
+    "code": "IN",
+    "pass": true
+  },
+  {
+    "code": "IT",
+    "pass": true
+  },
+  {
+    "code": "MX",
+    "pass": true
+  },
+  {
+    "code": "PL",
+    "pass": true
+  },
+  {
+    "code": "PT",
+    "pass": true
+  },
+  {
+    "code": "ZA",
+    "pass": true
+  },
+  {
+    "code": "KR",
+    "pass": true
+  },
+  {
+    "code": "ES",
+    "pass": true
+  },
+  {
+    "code": "AE",
+    "pass": true
+  },
+  {
+    "code": "AX",
+    "pass": true
+  },
+  {
+    "code": "AL",
+    "pass": true
+  },
+  {
+    "code": "DZ",
+    "pass": true
+  },
+  {
+    "code": "AS",
+    "pass": true
+  },
+  {
+    "code": "AD",
+    "pass": true
+  },
+  {
+    "code": "AI",
+    "pass": true
+  },
+  {
+    "code": "AR",
+    "pass": true
+  },
+  {
+    "code": "AM",
+    "pass": true
+  },
+  {
+    "code": "AZ",
+    "pass": true
+  },
+  {
+    "code": "BD",
+    "pass": true
+  },
+  {
+    "code": "BY",
+    "pass": true
+  },
+  {
+    "code": "BM",
+    "pass": true
+  },
+  {
+    "code": "IO",
+    "pass": true
+  },
+  {
+    "code": "BG",
+    "pass": true
+  },
+  {
+    "code": "CL",
+    "pass": true
+  },
+  {
+    "code": "CN",
+    "pass": true
+  },
+  {
+    "code": "CX",
+    "pass": true
+  },
+  {
+    "code": "CC",
+    "pass": true
+  },
+  {
+    "code": "CO",
+    "pass": true
+  },
+  {
+    "code": "CR",
+    "pass": true
+  },
+  {
+    "code": "HR",
+    "pass": true
+  },
+  {
+    "code": "CY",
+    "pass": true
+  },
+  {
+    "code": "DO",
+    "pass": true
+  },
+  {
+    "code": "EC",
+    "pass": true
+  },
+  {
+    "code": "EE",
+    "pass": true
+  },
+  {
+    "code": "FK",
+    "pass": true
+  },
+  {
+    "code": "FO",
+    "pass": true
+  },
+  {
+    "code": "GF",
+    "pass": true
+  },
+  {
+    "code": "PF",
+    "pass": true
+  },
+  {
+    "code": "GI",
+    "pass": true
+  },
+  {
+    "code": "GL",
+    "pass": true
+  },
+  {
+    "code": "GP",
+    "pass": true
+  },
+  {
+    "code": "GU",
+    "pass": true
+  },
+  {
+    "code": "GT",
+    "pass": true
+  },
+  {
+    "code": "GG",
+    "pass": true
+  },
+  {
+    "code": "HT",
+    "pass": true
+  },
+  {
+    "code": "HM",
+    "pass": true
+  },
+  {
+    "code": "HN",
+    "pass": true
+  },
+  {
+    "code": "HK",
+    "pass": true
+  },
+  {
+    "code": "HU",
+    "pass": true
+  },
+  {
+    "code": "IS",
+    "pass": true
+  },
+  {
+    "code": "ID",
+    "pass": true
+  },
+  {
+    "code": "IM",
+    "pass": true
+  },
+  {
+    "code": "JE",
+    "pass": true
+  },
+  {
+    "code": "KE",
+    "pass": true
+  },
+  {
+    "code": "LV",
+    "pass": true
+  },
+  {
+    "code": "LI",
+    "pass": true
+  },
+  {
+    "code": "LT",
+    "pass": true
+  },
+  {
+    "code": "LU",
+    "pass": true
+  },
+  {
+    "code": "MO",
+    "pass": true
+  },
+  {
+    "code": "MW",
+    "pass": true
+  },
+  {
+    "code": "MY",
+    "pass": true
+  },
+  {
+    "code": "MT",
+    "pass": true
+  },
+  {
+    "code": "MH",
+    "pass": true
+  },
+  {
+    "code": "MQ",
+    "pass": true
+  },
+  {
+    "code": "YT",
+    "pass": true
+  },
+  {
+    "code": "FM",
+    "pass": true
+  },
+  {
+    "code": "MD",
+    "pass": true
+  },
+  {
+    "code": "MC",
+    "pass": true
+  },
+  {
+    "code": "MN",
+    "pass": true
+  },
+  {
+    "code": "MA",
+    "pass": true
+  },
+  {
+    "code": "NR",
+    "pass": true
+  },
+  {
+    "code": "NC",
+    "pass": true
+  },
+  {
+    "code": "NU",
+    "pass": true
+  },
+  {
+    "code": "NF",
+    "pass": true
+  },
+  {
+    "code": "MK",
+    "pass": true
+  },
+  {
+    "code": "MP",
+    "pass": true
+  },
+  {
+    "code": "PK",
+    "pass": true
+  },
+  {
+    "code": "PW",
+    "pass": true
+  },
+  {
+    "code": "PA",
+    "pass": true
+  },
+  {
+    "code": "PY",
+    "pass": true
+  },
+  {
+    "code": "PE",
+    "pass": true
+  },
+  {
+    "code": "PH",
+    "pass": true
+  },
+  {
+    "code": "PN",
+    "pass": true
+  },
+  {
+    "code": "PR",
+    "pass": true
+  },
+  {
+    "code": "RE",
+    "pass": true
+  },
+  {
+    "code": "RO",
+    "pass": true
+  },
+  {
+    "code": "RU",
+    "pass": true
+  },
+  {
+    "code": "PM",
+    "pass": true
+  },
+  {
+    "code": "WS",
+    "pass": true
+  },
+  {
+    "code": "SM",
+    "pass": true
+  },
+  {
+    "code": "RS",
+    "pass": true
+  },
+  {
+    "code": "SK",
+    "pass": true
+  },
+  {
+    "code": "SI",
+    "pass": true
+  },
+  {
+    "code": "GS",
+    "pass": true
+  },
+  {
+    "code": "LK",
+    "pass": true
+  },
+  {
+    "code": "SJ",
+    "pass": true
+  },
+  {
+    "code": "TH",
+    "pass": true
+  },
+  {
+    "code": "TR",
+    "pass": true
+  },
+  {
+    "code": "TC",
+    "pass": true
+  },
+  {
+    "code": "UA",
+    "pass": true
+  },
+  {
+    "code": "VI",
+    "pass": true
+  },
+  {
+    "code": "UY",
+    "pass": true
+  },
+  {
+    "code": "VA",
+    "pass": true
+  },
+  {
+    "code": "VN",
+    "pass": true
+  },
+  {
+    "code": "WF",
+    "pass": true
+  }
+]

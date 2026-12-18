@@ -1,0 +1,6 @@
+npm ci = 0
+npm run verify = 0
+python3 scripts/validate-data.py = 0
+npm run audit:countries = 0
+npm run audit:browser = 0
+npm run audit:lighthouse = 0

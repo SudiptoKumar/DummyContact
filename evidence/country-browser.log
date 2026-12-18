@@ -1,0 +1,7 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> dummycontact@1.0.0-rc.2 audit:countries
+> node scripts/audit-countries.mjs
+
+Audit server ready
+125/125 country generation checks passed

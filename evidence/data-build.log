@@ -1,0 +1,78 @@
+{
+  "version": "562f0f92bce4c6df",
+  "excluded": {
+    "AE": 178171,
+    "LT": 1
+  },
+  "files": 33664,
+  "bytes": 346498078,
+  "largest": [
+    [
+      "countries/GB/NG1.json",
+      687046
+    ],
+    [
+      "countries/GB/SW1.json",
+      687023
+    ],
+    [
+      "countries/GB/RH1.json",
+      679974
+    ],
+    [
+      "countries/GB/LE1.json",
+      622939
+    ],
+    [
+      "countries/GB/SE1.json",
+      603428
+    ],
+    [
+      "countries/GB/BT4.json",
+      572390
+    ],
+    [
+      "countries/GB/OX1.json",
+      566648
+    ],
+    [
+      "countries/GB/ME1.json",
+      556863
+    ],
+    [
+      "countries/GB/BT3.json",
+      553778
+    ],
+    [
+      "countries/GB/LS1.json",
+      543071
+    ],
+    [
+      "countries/GB/PE1.json",
+      527205
+    ],
+    [
+      "countries/GB/PO1.json",
+      515963
+    ],
+    [
+      "countries/GB/PE2.json",
+      514839
+    ],
+    [
+      "countries/GB/NN1.json",
+      513580
+    ],
+    [
+      "countries/GB/BN1.json",
+      499511
+    ]
+  ],
+  "sources": {
+    "allCountries.zip": "2b6128207737c7bef08570ac61001c9a1ef302f738d4eab96261ed29acba9044",
+    "GB_full.csv.zip": "89c8f56ae132d213c8dc0a1435e4ada9482a53148d18b60336c444b851fc4c2c",
+    "CA_full.csv.zip": "68b6e0a3489bd2a0dea70ae9981e41b03c20e50c2ed25b0990ddecb56e4de378",
+    "NL_full.csv.zip": "94ac13b11ccaf91651af2ac3d81f0c5a53e3e9dffc00bb78c23b49f81bf83d78"
+  }
+}
+countries 124 records 4833159

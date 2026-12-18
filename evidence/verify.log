@@ -1,0 +1,61 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> dummycontact@1.0.0-rc.2 verify
+> npm run lint && npm run typecheck && npm test && npm run build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> dummycontact@1.0.0-rc.2 lint
+> node scripts/lint.mjs
+
+Design/security source checks passed (not a general-purpose ESLint audit).
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> dummycontact@1.0.0-rc.2 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> dummycontact@1.0.0-rc.2 test
+> node --experimental-strip-types --test tests/*.test.ts
+
+✔ normalization preserves zeros and alphanumeric code (1.610641ms)
+✔ same seed, same location, same date (3.133889ms)
+✔ sequence varies (1.692677ms)
+✔ 500 contacts stay in selected place (29.038238ms)
+✔ non-NANP phone masked (1.602987ms)
+✔ exports retain synthetic label and field values (1.852158ms)
+✔ CSV formula protection (0.284656ms)
+✔ dataset default exists and reverse index joined (9.384092ms)
+✔ dataset excludes AE and uses full GB CA NL (29.671421ms)
+✔ all Tier A locale packs usable (2.411569ms)
+✔ rng deterministic (0.156037ms)
+✔ eight providers use only reserved net/org and mask never stores a full account (19.394159ms)
+✔ gender selection explicit (0.151003ms)
+✔ all 125 bank masks contain exactly four digits and declared grouping (1.041916ms)
+✔ all 125 name packs are labelled and populated (15.299215ms)
+✔ AE cities generate without invented postal code (2.807007ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 491.894554
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> dummycontact@1.0.0-rc.2 build
+> node scripts/bootstrap.mjs && vite build && node scripts/pages.mjs
+
+vite v6.4.6 building for production...
+transforming...
+✓ 26 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   4.80 kB │ gzip:  1.71 kB
+dist/assets/worker-Dub4bul1.js   14.26 kB
+dist/assets/index-Bz_WFeUt.css   11.09 kB │ gzip:  2.96 kB
+dist/assets/index-Br8zr3Rh.js   157.83 kB │ gzip: 60.77 kB
+✓ built in 1.28s
+Static SEO pages: 71 + 404

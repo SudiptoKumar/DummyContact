@@ -1,0 +1,1277 @@
+{
+  "AD": {
+    "name": "Andbank",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=8",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "AE": {
+    "name": "Emirates NBD",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=9",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "AI": {
+    "name": "National Commercial Bank of Anguilla",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "AL": {
+    "name": "Banka Kombëtare Tregtare",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=10",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "AM": {
+    "name": "Ameriabank",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://www.nordea.com/en/doc/payment-guide-v3.3.pdf",
+    "note": "11–16 domestic digits; sample 12, exact bank format unverified."
+  },
+  "AR": {
+    "name": "Banco Nación",
+    "groups": [
+      13
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.airwallex.com/docs/payouts/payout-network/bank-accounts/argentina",
+    "note": "13 account digits only; bank and branch identifier excluded."
+  },
+  "AS": {
+    "name": "Territorial Bank of American Samoa",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.wellsfargo.com/checking/",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "AT": {
+    "name": "Erste Bank",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=11",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "AU": {
+    "name": "Commonwealth Bank",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented bank format",
+    "source": "https://www.commbank.com.au/support.digital-banking.confirm-account-number-digits.html",
+    "note": "CommBank standard account component eight digits."
+  },
+  "AX": {
+    "name": "Bank of Åland",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=31",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "AZ": {
+    "name": "ABB",
+    "groups": [
+      20
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=12",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "BD": {
+    "name": "Sonali Bank",
+    "groups": [
+      13
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://wise.com/help/articles/2932161/guide-to-bdt-transfers",
+    "note": "Up to 17 digits; reference 13 is not validated for Sonali Bank."
+  },
+  "BE": {
+    "name": "KBC Bank",
+    "groups": [
+      9
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=14",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "BG": {
+    "name": "UniCredit Bulbank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=15",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "BM": {
+    "name": "Butterfield Bank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "BR": {
+    "name": "Banco do Brasil",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=18",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "BY": {
+    "name": "Belarusbank",
+    "groups": [
+      20
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=19",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "CA": {
+    "name": "RBC Royal Bank",
+    "groups": [
+      7
+    ],
+    "separator": "",
+    "coverage": "Documented bank format",
+    "source": "https://www.rbcroyalbank.com/rbcexpress/rbc-express-sps-import-export.pdf",
+    "note": "RBC account component seven digits, excludes branch/institution."
+  },
+  "CC": {
+    "name": "Commonwealth Bank",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.commbank.com.au/support.digital-banking.confirm-account-number-digits.html",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "CH": {
+    "name": "UBS",
+    "groups": [
+      5,
+      4,
+      3
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=20",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "CL": {
+    "name": "BancoEstado (non-CuentaRUT test)",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "CN": {
+    "name": "Bank of China",
+    "groups": [
+      19
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://secure.ssa.gov/poms.nsf/links/0202402372",
+    "note": "Public transfer guide describes 19-digit account field; Bank of China-specific length and grouping are not verified."
+  },
+  "CO": {
+    "name": "Bancolombia",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented bank format",
+    "source": "https://docs.wise.com/guides/product/send-money/use-cases/correspondent-swift-pacs-examples",
+    "note": "Bancolombia exact 11 digits."
+  },
+  "CR": {
+    "name": "Banco Nacional de Costa Rica",
+    "groups": [
+      14
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=21",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "CX": {
+    "name": "Commonwealth Bank",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.commbank.com.au/support.digital-banking.confirm-account-number-digits.html",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "CY": {
+    "name": "Bank of Cyprus",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=22",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "CZ": {
+    "name": "Česká spořitelna",
+    "groups": [
+      6,
+      10
+    ],
+    "separator": "-",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=23",
+    "note": "Account prefix + account component, padded; bank identifier omitted."
+  },
+  "DE": {
+    "name": "Deutsche Bank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=24",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "DK": {
+    "name": "Danske Bank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=26",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "DO": {
+    "name": "Banreservas",
+    "groups": [
+      20
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=27",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "DZ": {
+    "name": "Banque Nationale d’Algérie",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.bank-of-algeria.dz/stoodroa/2021/03/instruction6294-1.pdf",
+    "note": "Bank of Algeria specifies the individual account component has 10 characters."
+  },
+  "EC": {
+    "name": "Banco Pichincha",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "EE": {
+    "name": "Swedbank",
+    "groups": [
+      14
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=28",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "ES": {
+    "name": "Banco Santander",
+    "groups": [
+      2,
+      10
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=30",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "FI": {
+    "name": "Nordea",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=31",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "FK": {
+    "name": "Standard Chartered",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=32",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "FM": {
+    "name": "Bank of the Federated States of Micronesia",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "FO": {
+    "name": "BankNordik",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=33",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "FR": {
+    "name": "BNP Paribas",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "GB": {
+    "name": "NatWest",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=35",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "GF": {
+    "name": "BRED Banque Populaire",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "GG": {
+    "name": "Butterfield Bank",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=35",
+    "note": "Registry explicitly includes territory in GB domestic system."
+  },
+  "GI": {
+    "name": "Gibraltar International Bank",
+    "groups": [
+      4,
+      8,
+      3
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=37",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "GL": {
+    "name": "GrønlandsBANKEN",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=38",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "GP": {
+    "name": "BRED Banque Populaire",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "GS": {
+    "name": "No local bank documented",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf",
+    "note": "No permanent population; cashless territory; no account standard verified; UK-style reference only."
+  },
+  "GT": {
+    "name": "Banco Industrial",
+    "groups": [
+      20
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=40",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "GU": {
+    "name": "Bank of Guam",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.wellsfargo.com/checking/",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "HK": {
+    "name": "HSBC Hong Kong",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://www.nordea.com/en/doc/payment-guide-v3.3.pdf",
+    "note": "6–9 digits; representative 8; HSBC-specific grouping unverified."
+  },
+  "HM": {
+    "name": "No local bank (uninhabited)",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+    "note": "Uninhabited Australian territory, no local bank. AU representative mask only."
+  },
+  "HN": {
+    "name": "Banco Atlántida",
+    "groups": [
+      20
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=41",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "HR": {
+    "name": "Zagrebačka banka",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=42",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "HT": {
+    "name": "Unibank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "HU": {
+    "name": "OTP Bank",
+    "groups": [
+      1,
+      8,
+      8
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=43",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "ID": {
+    "name": "Bank Mandiri",
+    "groups": [
+      13
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://metacpan.org/release/PERLANCAR/Sah-SchemaBundle-Business-ID-Mandiri-0.002/view/lib/Sah/SchemaBundle/Business/ID/Mandiri.pm",
+    "note": "Third-party 13-digit Mandiri rule; primary bank source unverified."
+  },
+  "IE": {
+    "name": "Bank of Ireland",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=44",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "IM": {
+    "name": "Isle of Man Bank",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=35",
+    "note": "Registry explicitly includes territory in GB domestic system."
+  },
+  "IN": {
+    "name": "State Bank of India",
+    "groups": [
+      9
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.nordea.com/en/doc/payment-guide-v3.3.pdf",
+    "note": "Guide describes nine account digits; SBI-specific length not verified."
+  },
+  "IO": {
+    "name": "Community Bank (Diego Garcia)",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.dodcommunitybank.com/home/locations/diego_garcia",
+    "note": "Operating bank documented; length is illustrative US-style reference, not confirmed for Community Bank."
+  },
+  "IS": {
+    "name": "Landsbankinn",
+    "groups": [
+      2,
+      6,
+      6,
+      4
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=47",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "IT": {
+    "name": "Intesa Sanpaolo",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=48",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "JE": {
+    "name": "NatWest International",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=35",
+    "note": "Registry explicitly includes territory in GB domestic system."
+  },
+  "JP": {
+    "name": "MUFG Bank",
+    "groups": [
+      7
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.nordea.com/en/doc/payment-guide-v3.3.pdf",
+    "note": "Japan typical 7-digit account component; bank/branch excluded."
+  },
+  "KE": {
+    "name": "KCB Bank",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://wise.com/help/articles/2932362/guide-to-kes-transfers",
+    "note": "8–20 digits; representative 12; bank-specific format unverified."
+  },
+  "KR": {
+    "name": "KB Kookmin Bank",
+    "groups": [
+      6,
+      2,
+      6
+    ],
+    "separator": "-",
+    "coverage": "Documented example",
+    "source": "https://fxkrw.com/pages/western-union-vs-wise-korea.php",
+    "note": "Secondary provider guide describes typical KB Kookmin grouping; primary bank confirmation NOT VERIFIED."
+  },
+  "LI": {
+    "name": "Liechtensteinische Landesbank",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=54",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "LK": {
+    "name": "Bank of Ceylon",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented bank format",
+    "source": "https://www.lankapay.net/en/for-you/real-time-payments-cefts",
+    "note": "Bank of Ceylon ten account digits without branch."
+  },
+  "LT": {
+    "name": "SEB Bank",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=55",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "LU": {
+    "name": "Spuerkeess",
+    "groups": [
+      13
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=56",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "LV": {
+    "name": "Swedbank",
+    "groups": [
+      13
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=57",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "MA": {
+    "name": "Attijariwafa Bank",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://secure.ssa.gov/apps10/POMS.NSF/lnx/0202402297",
+    "note": "16-digit account component; excludes institution and check key."
+  },
+  "MC": {
+    "name": "CMB Monaco",
+    "groups": [
+      11,
+      2
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=59",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "MD": {
+    "name": "maib",
+    "groups": [
+      18
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=60",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "MH": {
+    "name": "Bank of the Marshall Islands",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "MK": {
+    "name": "Komercijalna Banka",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=62",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "MN": {
+    "name": "Khan Bank",
+    "groups": [
+      4,
+      4,
+      4
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=63",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "MO": {
+    "name": "Banco Nacional Ultramarino",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "MP": {
+    "name": "Bank of Guam",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.wellsfargo.com/checking/",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "MQ": {
+    "name": "BRED Banque Populaire",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "MT": {
+    "name": "Bank of Valletta",
+    "groups": [
+      18
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=65",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "MW": {
+    "name": "National Bank of Malawi",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "MX": {
+    "name": "BBVA México",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.airwallex.com/docs/payouts/payout-network/bank-accounts/mexico",
+    "note": "Account component reference only; bank-specific length unverified."
+  },
+  "MY": {
+    "name": "Maybank",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented bank format",
+    "source": "https://www.uob.com.my/infinity/pdf/ibg-duitnow-participating-bank.pdf",
+    "note": "Maybank 12-digit account."
+  },
+  "NC": {
+    "name": "Banque Calédonienne d’Investissement",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "NF": {
+    "name": "Commonwealth Bank",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.commbank.com.au/support.digital-banking.confirm-account-number-digits.html",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "NL": {
+    "name": "ING",
+    "groups": [
+      3,
+      2,
+      2,
+      3
+    ],
+    "separator": " ",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=68",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "NO": {
+    "name": "DNB",
+    "groups": [
+      7
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=69",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "NR": {
+    "name": "Bendigo Bank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "NU": {
+    "name": "Kiwibank",
+    "groups": [
+      7,
+      3
+    ],
+    "separator": "-",
+    "coverage": "Reference format",
+    "source": "https://wise.com/au/blog/bsb-code-meaning-australia",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "NZ": {
+    "name": "ANZ New Zealand",
+    "groups": [
+      7,
+      3
+    ],
+    "separator": "-",
+    "coverage": "Documented account component",
+    "source": "https://wise.com/au/blog/bsb-code-meaning-australia",
+    "note": "Seven account digits plus three suffix digits; bank/branch excluded."
+  },
+  "PA": {
+    "name": "Banco General",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "PE": {
+    "name": "Banco de Crédito del Perú",
+    "groups": [
+      20
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://developer.payments.jpmorgan.com/docs/fraud-solutions/validation-services/capabilities/account-validation/account-validation-countries",
+    "note": "Provider lists 20-digit account field; not a claim of BCP domestic-only formatting."
+  },
+  "PF": {
+    "name": "Banque de Tahiti",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "PH": {
+    "name": "BDO Unibank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://wise.com/help/articles/5ZVX5ExdqoYlN1JXB8Gqsg/entering-php-bank-details",
+    "note": "7–12 digits; representative 10, bank-specific format unverified."
+  },
+  "PK": {
+    "name": "Habib Bank Limited",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=71",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "PL": {
+    "name": "PKO Bank Polski",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=72",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "PM": {
+    "name": "Caisse d’Épargne",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "PN": {
+    "name": "Government Treasurer (banking service; not a bank)",
+    "groups": [
+      7,
+      3
+    ],
+    "separator": "-",
+    "coverage": "Reference format",
+    "source": "https://digitallibrary.un.org/record/4102971/files/A_AC.109_2026_12-EN.pdf",
+    "note": "UN reports no banks; treasurer facilitates banking; name of servicing NZ bank not verified. NZ-style reference only."
+  },
+  "PR": {
+    "name": "Banco Popular de Puerto Rico",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.wellsfargo.com/checking/",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "PT": {
+    "name": "Caixa Geral de Depósitos",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=74",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "PW": {
+    "name": "Bank of Guam",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "PY": {
+    "name": "Banco Continental",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "RE": {
+    "name": "BRED Banque Populaire",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "RO": {
+    "name": "Banca Transilvania",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=76",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "RS": {
+    "name": "Banca Intesa",
+    "groups": [
+      15
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=77",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "RU": {
+    "name": "Sberbank",
+    "groups": [
+      20
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=78",
+    "note": "Registry domestic example 20 digits; display ungrouped account-only example; exact institution grouping unverified."
+  },
+  "SE": {
+    "name": "Swedbank",
+    "groups": [
+      7
+    ],
+    "separator": "",
+    "coverage": "Documented bank format",
+    "source": "https://www.swedbank.se/en/private/cards-and-payment/internet-bank-payment-service.html",
+    "note": "Swedbank example with four-digit clearing identifier and 11 combined digits; seven account digits alone."
+  },
+  "SG": {
+    "name": "DBS Bank",
+    "groups": [
+      3,
+      1,
+      6
+    ],
+    "separator": "-",
+    "coverage": "Documented bank format",
+    "source": "https://www.dbs.com.sg/personal/support/bank-general-bank-branch-names-codes.html",
+    "note": "DBS 10 digits shown as 3-1-6. Mask only, no separate branch value."
+  },
+  "SI": {
+    "name": "NLB",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=83",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "SJ": {
+    "name": "DNB",
+    "groups": [
+      7
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=69",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "SK": {
+    "name": "Slovenská sporiteľňa",
+    "groups": [
+      6,
+      10
+    ],
+    "separator": "-",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=84",
+    "note": "Account prefix + account component, padded; bank identifier omitted."
+  },
+  "SM": {
+    "name": "Cassa di Risparmio della Repubblica di San Marino",
+    "groups": [
+      12
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=85",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "TC": {
+    "name": "Scotiabank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "TH": {
+    "name": "Bangkok Bank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://wise.com/help/articles/6vDfEiS63QkncPhlPJyacu/entering-thb-bank-details",
+    "note": "5–16 digits; representative 10; bank-specific grouping unverified."
+  },
+  "TR": {
+    "name": "Ziraat Bankası",
+    "groups": [
+      16
+    ],
+    "separator": "",
+    "coverage": "Documented account component",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=91",
+    "note": "Account-only component; other identifiers omitted. No grouping claimed for electronic form."
+  },
+  "UA": {
+    "name": "PrivatBank",
+    "groups": [
+      19
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=92",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "US": {
+    "name": "Wells Fargo",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://www.wellsfargo.com/checking/",
+    "note": "Wells Fargo states 9–13 digits; 10 is a representative length, no claim universal grouping."
+  },
+  "UY": {
+    "name": "Banco República",
+    "groups": [
+      14
+    ],
+    "separator": "",
+    "coverage": "Documented bank format",
+    "source": "https://www.asistencia.brou.com.uy/preguntas/categoria/cambio-de-sistema",
+    "note": "BROU states 14 digits, without spaces or hyphens, composed of customer and subaccount components."
+  },
+  "VA": {
+    "name": "Institute for the Works of Religion",
+    "groups": [
+      15
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=93",
+    "note": "Domestic example; institution/branch identifier excluded. Representative format, not universal bank-specific format."
+  },
+  "VI": {
+    "name": "FirstBank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "https://www.wellsfargo.com/checking/",
+    "note": "Parent/regional banking reference; local bank exact length not independently verified."
+  },
+  "VN": {
+    "name": "Vietcombank",
+    "groups": [
+      8
+    ],
+    "separator": "",
+    "coverage": "Documented example",
+    "source": "https://www.airwallex.com/docs/payouts/beneficiaries/verify-a-beneficiary-account/viet-nam",
+    "note": "Provider describes an 8-digit test-compatible account field; other banks vary."
+  },
+  "WF": {
+    "name": "BNP Paribas Nouvelle-Calédonie",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "WS": {
+    "name": "National Bank of Samoa",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Reference format",
+    "source": "",
+    "note": "No documented account-only length/grouping established; ten-character synthetic UI fixture, NOT a real local account format."
+  },
+  "YT": {
+    "name": "BRED Banque Populaire",
+    "groups": [
+      11
+    ],
+    "separator": "",
+    "coverage": "Documented shared format",
+    "source": "https://www.swift.com/swift-resource/9606/download#page=34",
+    "note": "Registry explicitly includes territory in FR domestic system."
+  },
+  "ZA": {
+    "name": "Standard Bank",
+    "groups": [
+      10
+    ],
+    "separator": "",
+    "coverage": "Documented range example",
+    "source": "https://wise.com/help/articles/2932359/guide-to-zar-transfers",
+    "note": "7–11 digits; representative 10."
+  }
+}

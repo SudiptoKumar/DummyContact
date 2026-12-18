@@ -1,0 +1,66 @@
+[
+  {
+    "name": "default contact and every matching record",
+    "pass": true
+  },
+  {
+    "name": "phone light screenshot",
+    "pass": true
+  },
+  {
+    "name": "all individual fields and clipboard",
+    "pass": true
+  },
+  {
+    "name": "copy all and JSON",
+    "pass": true
+  },
+  {
+    "name": "seed reproduction and regeneration",
+    "pass": true
+  },
+  {
+    "name": "bulk all formats 500",
+    "pass": true
+  },
+  {
+    "name": "history open and clear",
+    "pass": true
+  },
+  {
+    "name": "phone dark screenshot and theme",
+    "pass": true
+  },
+  {
+    "name": "desktop screenshots",
+    "pass": true
+  },
+  {
+    "name": "gender selector",
+    "pass": true
+  },
+  {
+    "name": "country and random modes",
+    "pass": true
+  },
+  {
+    "name": "AE Country and explicit route",
+    "pass": true
+  },
+  {
+    "name": "ZIP no match and leading zero",
+    "pass": true
+  },
+  {
+    "name": "axe home both themes",
+    "pass": true
+  },
+  {
+    "name": "static pages and real 404",
+    "pass": true
+  },
+  {
+    "name": "no browser or CSP errors",
+    "pass": true
+  }
+]

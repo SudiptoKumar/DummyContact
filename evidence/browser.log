@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> dummycontact@1.0.0-rc.2 audit:browser
+> node scripts/browser.mjs
+
+Audit server ready
+PASS default contact and every matching record
+PASS phone light screenshot
+PASS all individual fields and clipboard
+PASS copy all and JSON
+PASS seed reproduction and regeneration
+PASS bulk all formats 500
+PASS history open and clear
+PASS phone dark screenshot and theme
+PASS desktop screenshots
+PASS gender selector
+PASS country and random modes
+PASS AE Country and explicit route
+PASS ZIP no match and leading zero
+PASS axe home both themes
+PASS static pages and real 404
+PASS no browser or CSP errors
+16/16 passed

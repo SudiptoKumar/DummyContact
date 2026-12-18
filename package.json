@@ -1,0 +1,36 @@
+{
+  "name": "dummycontact",
+  "version": "1.0.0-rc.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "build": "node scripts/bootstrap.mjs && vite build && node scripts/pages.mjs",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build",
+    "data:refresh": "python3 scripts/data.py --download && python3 scripts/compress-data.py",
+    "audit:browser": "node scripts/browser.mjs",
+    "audit:lighthouse": "node scripts/lighthouse.mjs",
+    "data:locales": "node scripts/locale-packs.mjs && python3 scripts/enrich-names.py",
+    "data:metadata": "node scripts/country-meta.mjs",
+    "data:ae": "python3 scripts/ae-places.py",
+    "audit:countries": "node scripts/audit-countries.mjs"
+  },
+  "dependencies": {
+    "lucide": "npm:lucide-static@0.468.0",
+    "tz-lookup": "^6.1.25",
+    "world-countries": "^5.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@faker-js/faker": "^9.9.0",
+    "@sparticuz/chromium": "^143.0.4",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^12.8.2",
+    "playwright": "^1.52.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
