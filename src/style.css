@@ -25,3 +25,6 @@
 
 /* phone overflow fix: grid/flex children must shrink below content size */
 .layout>*{min-width:0}.segments button{min-width:0}.search>*{min-width:0}.gender-card button{min-width:0}.card{min-width:0}
+
+/* brand heading: no underline on tap/hover */
+a.brand:hover,a.brand:active,a.brand:focus{text-decoration:none}
