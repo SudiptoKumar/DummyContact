@@ -21,8 +21,9 @@ Enter a ZIP or postal code, pick the matching place, and DummyContact builds a c
 ## Screenshots
 
 | Phone — light | Phone — dark |
-| --- | --- |
+| :---: | :---: |
 | <img src="evidence/phone-light.png" width="300" alt="DummyContact on phone, light theme"> | <img src="evidence/phone-dark.png" width="300" alt="DummyContact on phone, dark theme"> |
+
 
 <img src="evidence/desktop-light-viewport.png" alt="DummyContact on desktop, light theme">
 
@@ -38,18 +39,17 @@ Built for developers, QA testers, form testing, demos and sample data — anywhe
 
 ## Features
 
-| Feature | Detail |
-| --- | --- |
-| ZIP-first search | Reverse postal index across 124 searchable countries; exact matches first, leading zeros and alphanumeric codes preserved |
-| Country and Random modes | Generate from any of 125 countries, or let the site pick |
-| Man / Woman / Random | Local name lists per country, respecting your selection |
-| One-tap copy | Tap any field, or its copy icon, to copy it. Copy all and Copy JSON included |
-| Bulk export | Up to 500 contacts as CSV, JSON, vCard or TXT, generated in a Web Worker |
-| Reproducible seeds | Same seed + same place + same dataset version = same contact |
-| Local history | Optional, stored only in your browser (IndexedDB), clearable anytime |
-| Dark and light themes | Clean Apple-style design, symmetrical layout, no clutter |
-| Static country pages | Real format data and example codes per country, plus US state pages |
-| No backend | Static site, lazy-loaded data shards, no API keys, no login |
+- **ZIP-first search** — Reverse postal index across 124 searchable countries; exact matches first, leading zeros and alphanumeric codes preserved
+- **Country and Random modes** — Generate from any of 125 countries, or let the site pick
+- **Man / Woman / Random** — Local name lists per country, respecting your selection
+- **One-tap copy** — Tap any field, or its copy icon, to copy it. Copy all and Copy JSON included
+- **Bulk export** — Up to 500 contacts as CSV, JSON, vCard or TXT, generated in a Web Worker
+- **Reproducible seeds** — Same seed + same place + same dataset version = same contact
+- **Local history** — Optional, stored only in your browser (IndexedDB), clearable anytime
+- **Dark and light themes** — Clean Apple-style design, symmetrical layout, no clutter
+- **Static country pages** — Real format data and example codes per country, plus US state pages
+- **No backend** — Static site, lazy-loaded data shards, no API keys, no login
+
 
 ## What a contact contains
 
